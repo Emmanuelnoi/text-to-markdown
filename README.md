@@ -8,7 +8,7 @@ Accessibility-first rich text to markdown editor built with Angular, Tiptap, and
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.7-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-[**Live Demo**](https://www.richtext2markdown.com) • [**Case Study**](https://www.emmanuelnoi.dev/case-study/richtext-to-markdown)
+[**Live Demo**](https://richtext-2-markdown.netlify.app) • [**Case Study**](https://www.emmanuelnoi.dev/case-study/richtext-to-markdown)
 
 ## Why This Project
 
