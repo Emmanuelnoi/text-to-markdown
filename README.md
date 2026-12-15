@@ -28,6 +28,8 @@ Built as a solo product engineering project. I owned the Angular application arc
 
 ## Preview
 
+**Live app:** [richtext-2-markdown.netlify.app](https://richtext-2-markdown.netlify.app)
+
 ![Markdown Converter Demo](public/media/Richtext2markdown.gif)
 
 ## Architecture Snapshot
